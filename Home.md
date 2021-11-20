@@ -1,9 +1,9 @@
-CDS Documentation
+## CDS Documentation
 
-Latest release : [0.0.3](https://github.com/LoghinVladDev/CDS/releases/tag/0.0.3), [bugfix for 0.0.3](https://github.com/LoghinVladDev/CDS/releases/tag/0.0.3-bugfix)
-Next release : 0.0.4
+- Latest release : [0.0.3](https://github.com/LoghinVladDev/CDS/releases/tag/0.0.3), [bugfix for 0.0.3](https://github.com/LoghinVladDev/CDS/releases/tag/0.0.3-bugfix)
+- Next release : 0.0.4
 
-Index
+## Index
 
 #### [Getting Started](https://github.com/LoghinVladDev/CDS/wiki/Getting-Started)
 - [Importing Into Project](https://github.com/LoghinVladDev/CDS/wiki/Importing)
