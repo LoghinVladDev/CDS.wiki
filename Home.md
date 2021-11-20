@@ -1,3 +1,64 @@
-Welcome to the CDS wiki!
+CDS Documentation
 
-<TBA>
+Latest release : [0.0.3](https://github.com/LoghinVladDev/CDS/releases/tag/0.0.3), [bugfix for 0.0.3](https://github.com/LoghinVladDev/CDS/releases/tag/0.0.3-bugfix)
+Next release : 0.0.4
+
+Index
+
+#### [Getting Started](https://github.com/LoghinVladDev/CDS/wiki/Getting-Started)
+- [Importing Into Project](https://github.com/LoghinVladDev/CDS/wiki/Importing)
+- [Basic Syntax](https://github.com/LoghinVladDev/CDS/wiki/Basic-Syntax)
+- [Contributing](https://github.com/LoghinVladDev/CDS/wiki/Contributing)
+
+#### [Objects](https://github.com/LoghinVladDev/CDS/wiki/Objects)
+- [Collections](https://github.com/LoghinVladDev/CDS/wiki/Collections)
+  - [Array](https://github.com/LoghinVladDev/CDS/wiki/Array)
+  - [DoubleLinkedList](https://github.com/LoghinVladDev/CDS/wiki/DoubleLinkedList)
+  - [SingleLinkedList](https://github.com/LoghinVladDev/CDS/wiki/SingleLinkedList)
+  - [OrderedSet](https://github.com/LoghinVladDev/CDS/wiki/OrderedSet)
+  - [UnorderedSet](https://github.com/LoghinVladDev/CDS/wiki/UnorderedSet)
+  - [HashSet](https://github.com/LoghinVladDev/CDS/wiki/HashSet)
+  - [HashMap](https://github.com/LoghinVladDev/CDS/wiki/HashMap)
+- [JSON](https://github.com/LoghinVladDev/CDS/wiki/JSON)
+- [Random](https://github.com/LoghinVladDev/CDS/wiki/Random)
+- Functional
+  - [Function](https://github.com/LoghinVladDev/CDS/wiki/Function)
+  - [Async](https://github.com/LoghinVladDev/CDS/wiki/Async)
+  - [Generator](https://github.com/LoghinVladDev/CDS/wiki/Generator-Functions)
+  - [Timer](https://github.com/LoghinVladDev/CDS/wiki/Timer)
+  - [Functors](https://github.com/LoghinVladDev/CDS/wiki/Functors)
+- Networking
+  - [Socket](https://github.com/LoghinVladDev/CDS/wiki/Socket)
+- Primitives
+  - [Boolean](https://github.com/LoghinVladDev/CDS/wiki/Boolean)
+  - [Integer](https://github.com/LoghinVladDev/CDS/wiki/Integer)
+  - [Long](https://github.com/LoghinVladDev/CDS/wiki/Long)
+  - [Float](https://github.com/LoghinVladDev/CDS/wiki/Float)
+  - [Double](https://github.com/LoghinVladDev/CDS/wiki/Double)
+  - [String](https://github.com/LoghinVladDev/CDS/wiki/String)
+  - [Pair](https://github.com/LoghinVladDev/CDS/wiki/Pair)
+  - [Pointer](https://github.com/LoghinVladDev/CDS/wiki/Pointer)
+  - [Reference](https://github.com/LoghinVladDev/CDS/wiki/Reference)
+  - [Range](https://github.com/LoghinVladDev/CDS/wiki/Range)
+  - [Optional](https://github.com/LoghinVladDev/CDS/wiki/Optional)
+  - [Sequence](https://github.com/LoghinVladDev/CDS/wiki/Sequence)
+  - [Union](https://github.com/LoghinVladDev/CDS/wiki/Union)
+  - [Exception](https://github.com/LoghinVladDev/CDS/wiki/Exception)
+  - [Type Aliases](https://github.com/LoghinVladDev/CDS/wiki/Types)
+- Threading
+  - [Thread](https://github.com/LoghinVladDev/CDS/wiki/Thread)
+  - [Mutex](https://github.com/LoghinVladDev/CDS/wiki/Mutex)
+  - [Semaphore](https://github.com/LoghinVladDev/CDS/wiki/Semaphore)
+  - [Atomic](https://github.com/LoghinVladDev/CDS/wiki/Atomic)
+  - [Async](https://github.com/LoghinVladDev/CDS/wiki/Async)
+  - [Generator](https://github.com/LoghinVladDev/CDS/wiki/Generator-Functions)
+  - [Timer](https://github.com/LoghinVladDev/CDS/wiki/Timer)
+#### [Metaprogramming](https://github.com/LoghinVladDev/CDS/wiki/Meta)
+- [Concepts](https://github.com/LoghinVladDev/CDS/wiki/Concepts)
+- [Debug Options](https://github.com/LoghinVladDev/CDS/wiki/Debug)
+- [Options](https://github.com/LoghinVladDev/CDS/wiki/Options)
+- [Traits](https://github.com/LoghinVladDev/CDS/wiki/Traits)
+- [Warnings](https://github.com/LoghinVladDev/CDS/wiki/Warnings)
+- [Utilities](https://github.com/LoghinVladDev/CDS/wiki/Utility)
+- [Platform](https://github.com/LoghinVladDev/CDS/wiki/Platform)
+- [Compiler & Language](https://github.com/LoghinVladDev/CDS/wiki/Compiler-Information)
